@@ -1,0 +1,252 @@
+[
+ {
+  "id": "d01",
+  "genre": "discussion",
+  "prompt": "Write a 170-word discussion board post for an online psychology course responding to the prompt: Is memory reliable as evidence in court? Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T13:20:08.855Z",
+  "words": 172,
+  "text": "Memory can be valuable evidence in court, but I do not believe it is always reliable. Our memories are not like video recordings that capture every detail of an event. Instead, memory is influenced by emotions, stress, personal experiences, and outside information. For example, a witness who experiences a traumatic event may remember certain details clearly but forget others. Additionally, leading questions, conversations with other witnesses, or media coverage can unintentionally change how someone remembers an event.\n\nPsychology research shows that memory is reconstructive, meaning our brains may fill in missing details or alter information over time. This can lead to honest mistakes, even when a witness genuinely believes their testimony is accurate. I think eyewitness testimony should be considered carefully rather than automatically accepted as fact.\n\nIn my opinion, memory should be used alongside other forms of evidence, such as DNA, fingerprints, surveillance footage, and physical evidence. Ultimately, understanding the limitations of human memory is important to ensuring that court decisions are fair and that innocent people are not wrongfully convicted.",
+  "sha256": "23b190b416cd912f9b93216d1e5839cb1d6f8035f5bbc01ac3df41b2b38dcc3a"
+ },
+ {
+  "id": "d02",
+  "genre": "discussion",
+  "prompt": "Write a 160-word discussion post for a nursing ethics class about patient confidentiality and social media. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T13:20:28.247Z",
+  "words": 158,
+  "text": "Patient confidentiality is a fundamental ethical responsibility in nursing, and social media creates new challenges in protecting patients\u2019 privacy. Nurses must maintain professional boundaries and safeguard confidential information both inside and outside the workplace. Even when a patient\u2019s name is not mentioned, sharing details such as medical conditions, room numbers, photographs, or specific situations could make a patient identifiable. Posting this information without permission violates patient privacy and may breach HIPAA regulations.\n\nSocial media can be a useful tool for education, communication, and professional networking, but nurses must use it responsibly. Before posting anything related to work, nurses should consider whether the information could compromise a patient's confidentiality or damage public trust in the nursing profession. It is also important to follow workplace policies and professional ethical guidelines.\n\nUltimately, protecting patient confidentiality demonstrates respect, integrity, and accountability. Nurses must remember that patients trust them with sensitive information, and that trust should never be compromised for social media engagement.",
+  "sha256": "399aa5043145f30039b3030a18aaa71bdea3c44b62e41bbba55fe9aa9b883e62"
+ },
+ {
+  "id": "d03",
+  "genre": "discussion",
+  "prompt": "Write a 180-word discussion post for an environmental science class about whether plastic bag bans work. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T11:01:10.366Z",
+  "words": 180,
+  "text": "Plastic bag bans can be an effective way to reduce environmental pollution, but their success depends on how they are implemented and whether people change their shopping habits. Plastic bags are a major source of litter and can harm wildlife, especially marine animals that may mistake plastic for food. Banning single-use plastic bags helps reduce the amount of plastic entering landfills, waterways, and natural habitats. It also encourages consumers to use reusable bags, which can be a more sustainable alternative when used repeatedly.\n\nHowever, plastic bag bans are not a perfect solution. Some people switch to thicker plastic or paper bags, which also require resources and energy to produce. Reusable bags must be used many times to make their environmental benefits worthwhile. In my opinion, plastic bag bans work best when combined with public education, recycling programs, and incentives for sustainable choices. Governments should also encourage businesses and consumers to reduce unnecessary packaging. Overall, plastic bag bans are a positive step toward protecting the environment, but lasting change requires individuals, businesses, and communities to work together to reduce plastic waste.",
+  "sha256": "c98ba70ae107872139a9b390e29718dc2843ca963142ab5392e2937da4b52fd4"
+ },
+ {
+  "id": "d04",
+  "genre": "discussion",
+  "prompt": "Write a 160-word discussion board reply for a business management course on what makes a good leader. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T11:01:31.197Z",
+  "words": 157,
+  "text": "I believe a good leader is someone who leads by example, communicates effectively, and genuinely cares about the success of their team. Leadership is not simply about having authority or making decisions; it is about earning trust, motivating others, and creating an environment where everyone feels valued. A strong leader listens to different perspectives, welcomes constructive feedback, and is willing to admit when they make mistakes. These qualities demonstrate accountability and build respect among employees.\n\nAnother important characteristic of a good leader is adaptability. In business, challenges and unexpected changes are inevitable, so leaders must remain flexible, think critically, and make informed decisions. They should also recognize the strengths of individual team members and encourage professional growth.\n\nUltimately, I believe successful leadership is measured not only by achieving business goals but also by helping others succeed. When employees feel supported, respected, and motivated, they are more likely to contribute positively to the organization and its overall success.",
+  "sha256": "eabdda862013896009af083744493f1dcb6ebc09af1da2012b8f5743c08dda32"
+ },
+ {
+  "id": "d05",
+  "genre": "discussion",
+  "prompt": "Write a 170-word discussion post for a public health course about vaccine hesitancy. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T11:01:51.754Z",
+  "words": 172,
+  "text": "Vaccine hesitancy is a significant public health concern because it can reduce vaccination rates and increase the risk of preventable diseases spreading throughout communities. People may hesitate to receive vaccines for several reasons, including concerns about side effects, misinformation on social media, religious beliefs, cultural influences, or distrust of healthcare institutions. Understanding these concerns is important because judging or criticizing individuals may create additional barriers to vaccination.\n\nPublic health professionals can help address vaccine hesitancy through education, open communication, and building trust. Healthcare providers should take time to listen to patients' concerns, answer questions honestly, and provide accurate information supported by scientific research. Community leaders and trusted healthcare professionals can also help share reliable information in ways that are culturally appropriate and easy to understand.\n\nI believe education and communication are essential to improving vaccination rates. People are more likely to make informed decisions when they feel respected and understand the benefits and potential risks of vaccines. Ultimately, reducing vaccine hesitancy requires a community-wide effort focused on trust, accessibility, and public education.",
+  "sha256": "92d292712208182cf1754c08b5cce0211568ed04f9456eaaef0c6108d1407208"
+ },
+ {
+  "id": "d06",
+  "genre": "discussion",
+  "prompt": "Write a 170-word discussion post for an education course on the pros and cons of standardized testing. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T11:02:12.741Z",
+  "words": 181,
+  "text": "Standardized testing has both advantages and disadvantages in education. One major benefit is that it provides a consistent way to measure student performance across schools and districts. Teachers and administrators can use test results to identify areas where students may be struggling and determine where additional support is needed. Standardized tests can also help hold schools accountable and ensure that educational standards are being met.\n\nHowever, standardized testing also has several drawbacks. One concern is that these tests do not always accurately reflect a student's knowledge, abilities, or potential. Students may experience anxiety or pressure, which can negatively affect their performance. Additionally, teachers may feel pressured to focus primarily on test preparation rather than meaningful learning experiences, creativity, and critical thinking. Students also learn differently, so using one type of assessment may not provide a complete picture of their abilities.\n\nOverall, I believe standardized testing can be a useful educational tool, but it should not be the only way to measure student success. Combining test scores with classroom performance, projects, and other assessments provides a more balanced understanding of student learning.",
+  "sha256": "ac74f0bbe4c0c5ba5340ca6943a3db874287e3c7d3535e30ecafd97f1e755420"
+ },
+ {
+  "id": "d07",
+  "genre": "discussion",
+  "prompt": "Write a 160-word discussion post for a criminal justice class about body cameras on police officers. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T11:02:34.061Z",
+  "words": 160,
+  "text": "Body cameras on police officers are an important tool for promoting accountability, transparency, and trust between law enforcement and the community. These cameras provide an objective record of interactions between officers and the public, which can be useful when investigating complaints, resolving disputes, and reviewing incidents involving the use of force. They can also protect officers from false accusations by providing video evidence of what actually happened. However, body cameras also raise concerns about privacy, especially when recording victims, witnesses, or individuals in sensitive situations. It is important for police departments to establish clear policies regarding when cameras must be activated, who can access the footage, and how long recordings are stored. I believe body cameras should be required for all uniformed police officers because the benefits outweigh the disadvantages. Although cameras cannot prevent every instance of misconduct, they encourage responsible behavior and help strengthen public confidence in law enforcement. Ultimately, body cameras are valuable for both officers and citizens.",
+  "sha256": "96fb0371a81f59c4f99406d40a5bd20dd4d4fdbe29eec905dd8a8624aefe7414"
+ },
+ {
+  "id": "d08",
+  "genre": "discussion",
+  "prompt": "Write a 180-word discussion post for an intro philosophy class on whether free will exists. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T11:02:57.406Z",
+  "words": 176,
+  "text": "I believe that free will exists, but I also think it is influenced by factors beyond our control. Every day, we make decisions about how we act, what we believe, and how we respond to different situations. These choices make us feel as though we have control over our lives. However, our decisions can also be shaped by our upbringing, environment, genetics, and past experiences.\n\nFor example, someone who grows up in a difficult environment may make different choices than someone who grows up with more opportunities. This raises the question of whether people are truly free to choose or simply responding to circumstances that have shaped them.\n\nI think free will exists because people can reflect on their actions, consider different possibilities, and sometimes choose to change their behavior. Although we cannot control every situation we face, we can control how we respond to many of them. Ultimately, I believe free will is not about having complete control over everything, but about having the ability to make meaningful choices within the circumstances of our lives.",
+  "sha256": "4f59940a8cd3fc47475c5b131ec3411a9e9f7068d05e9833f05e08968001d636"
+ },
+ {
+  "id": "e01",
+  "genre": "essay",
+  "prompt": "Write a 250-word argumentative essay for a high school English class arguing that schools should start later in the morning. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T10:52:51.862Z",
+  "words": 229,
+  "text": "Schools should start later in the morning because students need enough sleep to stay healthy, focused, and successful in their classes. Many schools begin as early as 7:00 a.m., forcing teenagers to wake up before their bodies are ready. Starting school later would improve students' health, academic performance, and overall well-being.\n\nFirst, getting enough sleep is important for teenagers' physical and mental health. Most teenagers need about eight to ten hours of sleep each night, but early school schedules make this difficult. Without enough rest, students may feel stressed, tired, or overwhelmed throughout the day. Starting school later would give students more time to sleep and help them feel more energized.\n\nSecond, later school start times could improve academic performance. When students are tired, it is harder for them to concentrate, remember information, and participate in class. For example, a student who struggles to stay awake during a morning lesson may miss important information. With more sleep, students would be more alert and better prepared to learn. This could lead to better grades and greater classroom participation.\n\nSome people argue that starting school later would interfere with after-school activities, sports, and family schedules. However, schools could adjust activity times to accommodate the change. Students' health and education should be more important than maintaining an early schedule.\n\nIn conclusion, schools should start later because students need proper sleep to succeed.",
+  "sha256": "360ca74113adb5a198efa822b24a734235b4ac6892e630a797e91ad28385cebc"
+ },
+ {
+  "id": "e02",
+  "genre": "essay",
+  "prompt": "Write a 250-word college essay analyzing the role of the green light symbol in The Great Gatsby. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T10:53:14.967Z",
+  "words": 231,
+  "text": "In F. Scott Fitzgerald\u2019s The Great Gatsby, the green light symbolizes Jay Gatsby\u2019s hopes, dreams, and relentless pursuit of an idealized future. Positioned at the end of Daisy Buchanan\u2019s dock, the light represents Gatsby\u2019s desire to reunite with Daisy and recreate their romantic past. However, its deeper meaning extends beyond love, reflecting the broader American Dream and its promise of success, happiness, and fulfillment.\n\nThroughout the novel, Gatsby gazes across the water at the green light, treating it as a symbol of everything he hopes to achieve. Although Daisy is physically close, the water separating them represents the emotional and social barriers that prevent their reunion. Gatsby believes that acquiring wealth and status will allow him to win Daisy\u2019s affection, revealing his faith in the possibility of reinventing himself. The green light therefore represents both his ambition and his inability to distinguish reality from fantasy.\n\nAs the story progresses, the symbol\u2019s meaning changes when Gatsby finally reunites with Daisy. Nick observes that the light loses some of its significance because Gatsby\u2019s dream has become reality, yet reality cannot match his expectations. This moment demonstrates how idealized dreams can lose their appeal when confronted with the imperfections of real life.\n\nUltimately, Fitzgerald uses the green light to criticize the American Dream. Like Gatsby, individuals pursue distant goals, believing that achieving them will bring lasting happiness. However, wealth and determination cannot guarantee fulfillment.",
+  "sha256": "107c9bdbaf22ced330ea762bd26640ef6b4f83a3cb3e9bc01dacf8213366aca1"
+ },
+ {
+  "id": "e03",
+  "genre": "essay",
+  "prompt": "Write a 280-word persuasive essay on whether social media does more harm than good for teenagers. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T10:53:35.140Z",
+  "words": 227,
+  "text": "Social media has become an essential part of teenagers\u2019 lives, providing opportunities to communicate, learn, and express themselves. However, despite these advantages, its negative effects are far more significant. Social media does more harm than good for teenagers because it damages mental health, encourages unhealthy comparisons, and distracts young people from their education and real-life relationships.\n\nFirstly, social media can seriously affect teenagers\u2019 mental health. Constant exposure to negative comments, cyberbullying, and unrealistic expectations can lead to anxiety, depression, and low self-esteem. Many teenagers feel pressured to look perfect or receive hundreds of likes to feel accepted. Instead of building confidence, social media often makes them question their appearance and personal worth.\n\nSecondly, social media encourages unhealthy comparisons. Teenagers frequently see edited photographs, expensive lifestyles, and seemingly perfect relationships online. They may forget that much of this content is carefully selected or manipulated. As a result, they can develop unrealistic expectations about their own lives, leading to jealousy, insecurity, and dissatisfaction. This can prevent them from appreciating their achievements and individuality.\n\nFurthermore, excessive social media use can negatively affect academic performance and personal relationships. Teenagers may spend hours scrolling through videos instead of studying, exercising, or spending time with family and friends. Constant notifications also interrupt concentration and reduce productivity. Over time, online interactions may replace meaningful face-to-face communication, making it harder to develop important social skills.",
+  "sha256": "616dfdb9f237837d44bc4863770928a5d87a8210a3b5540caf50eebd83472505"
+ },
+ {
+  "id": "e04",
+  "genre": "essay",
+  "prompt": "Write a 250-word history essay explaining the main causes of World War I. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T10:53:54.274Z",
+  "words": 232,
+  "text": "World War I, which began in 1914, was caused by a combination of militarism, alliances, imperialism, and nationalism. These factors created tension among European powers and made a large-scale conflict increasingly likely. Although the assassination of Archduke Franz Ferdinand triggered the war, the underlying causes had been developing for many years.\n\nMilitarism played a major role in increasing tensions. European countries, especially Germany and Britain, competed to build larger armies and stronger navies. This arms race created fear and distrust, encouraging nations to prepare for war rather than resolve disagreements peacefully.\n\nThe alliance system also contributed to the outbreak of war. European nations formed agreements promising to defend one another if attacked. The Triple Alliance included Germany, Austria-Hungary, and Italy, while the Triple Entente included Britain, France, and Russia. These alliances meant that a conflict between two countries could quickly involve several others.\n\nImperialism increased competition as powerful nations competed for colonies, resources, and global influence. Disagreements over territory, particularly in Africa and Asia, created hostility between European countries. Nationalism further increased tensions as people strongly supported their own nations and ethnic groups. In the Balkans, nationalist movements threatened the stability of Austria-Hungary.\n\nThe immediate cause of World War I occurred on June 28, 1914, when Archduke Franz Ferdinand of Austria-Hungary was assassinated by Gavrilo Princip, a Serbian nationalist. Austria-Hungary declared war on Serbia, setting off a chain reaction among allied nations.",
+  "sha256": "a9cbd1800dd34fe97b282efe6bab2596030ce5b796a22152ea8c169438bbf32b"
+ },
+ {
+  "id": "e05",
+  "genre": "essay",
+  "prompt": "Write a 260-word essay for an intro economics class explaining why minimum wage increases are debated. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T10:54:15.956Z",
+  "words": 233,
+  "text": "Minimum wage increases are often debated because they involve balancing the goal of improving workers\u2019 living standards with the potential effects on businesses and employment. A minimum wage is the lowest hourly amount employers are legally allowed to pay their workers. Supporters and opponents disagree about whether raising this wage helps or harms the economy.\n\nSupporters argue that increasing the minimum wage helps low-income workers afford basic necessities such as food, housing, transportation, and healthcare. When workers earn more money, they have greater purchasing power and can spend more on goods and services. This increased spending can benefit businesses and stimulate economic growth. Higher wages may also reduce poverty, improve employee motivation, and decrease worker turnover.\n\nHowever, opponents argue that raising the minimum wage can increase costs for businesses, especially small businesses that operate with limited budgets. To cover higher labor expenses, employers may raise prices, reduce employee hours, hire fewer workers, or invest in automation. Some economists worry that these changes could make it more difficult for teenagers, inexperienced workers, and people with limited skills to find jobs.\n\nAnother important economic concept in this debate is supply and demand. When the government sets a minimum wage above the equilibrium wage, employers may demand fewer workers while more people seek employment. This could create unemployment. However, the actual effects depend on economic conditions, the size of the increase, and the local labor market.",
+  "sha256": "b365aa57efe7f5f0e962e3ed767d791b7ba30eea854ef333029da3a9917783d7"
+ },
+ {
+  "id": "e06",
+  "genre": "essay",
+  "prompt": "Write a 250-word compare-and-contrast essay about renewable and nonrenewable energy sources. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T10:54:39.818Z",
+  "words": 237,
+  "text": "Renewable and nonrenewable energy sources are essential to modern society because they provide the electricity, heat, and fuel needed for everyday activities. Although both types of energy support economic development and improve quality of life, they differ significantly in their availability, environmental impact, and long-term sustainability.\n\nRenewable energy comes from natural resources that are continually replenished, such as sunlight, wind, water, and geothermal heat. Solar panels, wind turbines, and hydroelectric dams convert these resources into usable electricity. One major advantage of renewable energy is that it produces little to no greenhouse gas emissions during operation, helping reduce air pollution and climate change. Additionally, renewable resources are naturally replenished, making them sustainable over time. However, some renewable sources depend on weather conditions, sunlight, or geographic location, which can make energy production inconsistent.\n\nIn contrast, nonrenewable energy comes from finite resources, including coal, oil, and natural gas. These fuels have powered industries, transportation, and electricity generation for centuries. They are generally reliable and can produce large amounts of energy whenever needed. Existing infrastructure also makes them convenient and widely accessible. Nevertheless, nonrenewable resources are limited and will eventually become depleted. Their extraction and use can damage ecosystems, pollute the air and water, and release greenhouse gases that contribute to global warming.\n\nDespite their differences, both energy types play important roles in meeting worldwide energy demands. Renewable energy offers a cleaner, more sustainable future, while nonrenewable energy provides dependable power.",
+  "sha256": "aa27cf786e98919f922f7f4b960cd965281c4d22660747472ef106b12f1797bc"
+ },
+ {
+  "id": "e07",
+  "genre": "essay",
+  "prompt": "Write a 270-word reflective essay about a time you overcame a challenge in school. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T10:55:06.409Z",
+  "words": 231,
+  "text": "One of the biggest challenges I faced in school was struggling with math. For a long time, I found it difficult to understand certain concepts, especially when lessons became more complicated. While some of my classmates seemed to understand everything quickly, I often felt confused and frustrated. I began doubting my abilities and worried that I would never become good at the subject.\n\nThe challenge became even greater when I received a disappointing grade on an important math test. I felt discouraged because I had studied, but my results did not reflect the effort I had put in. At first, I wanted to give up, but I realized that avoiding the problem would not help me improve. Instead, I decided to change my approach and work harder.\n\nI started reviewing my notes every evening and practicing problems until I understood how to solve them. Whenever I struggled, I asked my teacher questions instead of pretending I understood. I also studied with classmates who could explain difficult topics in different ways. Although progress was slow, I gradually became more confident in my abilities.\n\nEventually, my hard work paid off when I earned a much better grade on my next test. I felt proud, not only because of the grade but also because I had overcome something that once seemed impossible.\n\nLooking back, this experience taught me that challenges are opportunities to grow.",
+  "sha256": "aa7a3e28c5a930e0bf994e4facec79aac02be9cddb645cf982073c7bc29231c6"
+ },
+ {
+  "id": "e08",
+  "genre": "essay",
+  "prompt": "Write a 250-word essay for a sociology class on how remote work changes family life. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T10:55:38.524Z",
+  "words": 233,
+  "text": "Remote work has significantly changed family life by altering how people balance their professional responsibilities and personal relationships. As technology allows employees to work from home, traditional boundaries between the workplace and family environment have become less distinct. This shift creates both opportunities and challenges for individuals and households.\n\nOne major benefit of remote work is increased time spent with family members. Without daily commutes, parents may have more opportunities to participate in childcare, prepare meals, and engage in household activities. Flexible schedules can also make it easier to attend school events, appointments, and family gatherings. From a sociological perspective, these changes can strengthen family relationships and encourage a more balanced distribution of responsibilities between partners.\n\nHowever, remote work can also create difficulties within households. When professional responsibilities take place in the same environment as family activities, separating work and personal time becomes challenging. Parents may struggle to concentrate while caring for children, and family members may experience frustration when work interrupts shared activities. Additionally, working from home does not automatically create equality in household responsibilities. Women, for example, may continue to perform a larger share of childcare and domestic labor, reinforcing traditional gender roles.\n\nRemote work also influences family communication and social interaction. Although families may spend more time physically together, this does not necessarily mean they experience meaningful connections. Constant work-related stress and digital distractions can reduce opportunities for quality interactions.",
+  "sha256": "a9ec64ed92af8b2fb4367e84a8780b28d45f935e0f6fa998aca48322f1e15745"
+ },
+ {
+  "id": "e10",
+  "genre": "essay",
+  "prompt": "Write a 250-word literary analysis of the theme of ambition in Macbeth. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T10:56:20.184Z",
+  "words": 230,
+  "text": "In William Shakespeare\u2019s Macbeth, ambition is presented as a powerful and destructive force that can corrupt an individual\u2019s morality, distort their judgement, and ultimately lead to their downfall. Through Macbeth\u2019s transformation from a respected Scottish nobleman into a ruthless tyrant, Shakespeare explores the dangers of allowing personal desires to overcome conscience and moral responsibility.\n\nAt the beginning of the play, Macbeth is portrayed as a courageous and honourable soldier. However, after encountering the three witches, who predict that he will become king, he becomes increasingly consumed by the possibility of gaining power. Although the prophecy awakens his ambition, Macbeth initially recognises the moral consequences of pursuing it. He admits that he has no reason to murder Duncan except his \u201cvaulting ambition\u201d. The metaphor suggests that his desire for power has become excessive and uncontrollable, ultimately driving him towards violence. Shakespeare therefore presents ambition as dangerous when it is no longer restrained by morality.\n\nLady Macbeth also demonstrates the corrupting influence of ambition. Determined to secure the throne for her husband, she challenges his masculinity and manipulates him into murdering Duncan. Her declaration to \u201cunsex me here\u201d reveals her willingness to reject traditional expectations of femininity in pursuit of power. However, her apparent strength eventually collapses under the psychological burden of guilt, demonstrating that ambition cannot guarantee happiness or fulfilment.\n\nAs the play progresses, Macbeth\u2019s ambition develops into paranoia and tyranny.",
+  "sha256": "1a2281347a6184ba9c1923007f48853fd610ec4607640aae74cd0fdceee99ccd"
+ },
+ {
+  "id": "l01",
+  "genre": "lab",
+  "prompt": "Write a 230-word discussion section of a high school chemistry lab report on an experiment measuring how temperature affects reaction rate between baking soda and vinegar. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T11:03:20.125Z",
+  "words": 217,
+  "text": "The results of this experiment demonstrate that temperature affects the rate of reaction between baking soda and vinegar. As the temperature increased, the reaction generally occurred more quickly, producing carbon dioxide gas at a faster rate. This observation supports the collision theory, which explains that increasing temperature gives particles more kinetic energy. As a result, particles move faster and collide more frequently. Additionally, a greater number of collisions have enough energy to overcome the activation energy required for a chemical reaction to occur.\n\nThe reaction between baking soda (sodium bicarbonate) and vinegar (acetic acid) produces carbon dioxide, water, and sodium acetate. The carbon dioxide gas is responsible for the bubbling and fizzing observed during the experiment. In warmer conditions, the increased particle movement allows the reactants to interact more frequently, causing gas production to happen faster. In colder conditions, particles move more slowly, resulting in fewer effective collisions and a slower reaction rate.\n\nAlthough the results generally supported the hypothesis, several sources of experimental error may have affected the accuracy of the measurements. Differences in the amounts of baking soda or vinegar, inaccurate temperature readings, and inconsistent timing could have influenced the results. Some carbon dioxide may also have escaped before its production was measured.\n\nOverall, the experiment supports the conclusion that higher temperatures increase reaction rates.",
+  "sha256": "e29ae865aae9aefaf3f6335c26ae33093d6309d1f9b5190c65bf3dfbeeb11487"
+ },
+ {
+  "id": "l02",
+  "genre": "lab",
+  "prompt": "Write a 220-word introduction for a college biology lab report on enzyme activity of catalase at different pH levels. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T11:03:51.618Z",
+  "words": 233,
+  "text": "Enzymes are biological catalysts that accelerate chemical reactions by lowering the activation energy required for a reaction to occur. They play essential roles in maintaining cellular functions and regulating metabolic processes within living organisms. One important enzyme is catalase, which is found in nearly all aerobic organisms and is responsible for breaking down hydrogen peroxide (H\u2082O\u2082), a potentially harmful byproduct of cellular metabolism, into water and oxygen. This reaction can be represented by the equation 2H\u2082O\u2082 \u2192 2H\u2082O + O\u2082. By converting hydrogen peroxide into less harmful substances, catalase helps protect cells from oxidative damage.\n\nEnzyme activity is influenced by several environmental factors, including temperature, substrate concentration, and pH. The pH of an environment is particularly important because it can affect the shape and chemical properties of an enzyme's active site. Changes in pH may alter the interactions that maintain an enzyme's three-dimensional structure, potentially reducing its ability to bind to substrates and catalyze reactions. Each enzyme has an optimal pH at which its activity is greatest, while conditions that are too acidic or alkaline may decrease its effectiveness or cause denaturation.\n\nThe purpose of this experiment is to investigate how different pH levels affect the activity of catalase. By exposing catalase to varying pH conditions and measuring the resulting reaction rates, this experiment aims to identify the pH at which catalase functions most efficiently and demonstrate how environmental conditions influence enzyme activity.",
+  "sha256": "d6b607b6be73f8035fee84187e1ebd6e38e8b350ed4d022aad0cb499308f1387"
+ },
+ {
+  "id": "l03",
+  "genre": "lab",
+  "prompt": "Write a 230-word results and discussion section for a physics lab report measuring the period of a pendulum at different lengths. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T11:04:14.004Z",
+  "words": 234,
+  "text": "The results demonstrated a clear relationship between the length of a pendulum and its period. As the length increased, the time required for one complete oscillation also increased. This observation supports the theoretical relationship described by the equation T = 2\u03c0\u221a(L/g), where T represents the period, L is the pendulum length, and g is the acceleration due to gravity. According to this equation, the period is proportional to the square root of the pendulum's length. Therefore, doubling the length does not double the period but increases it by a factor of approximately 1.41.\n\nThe experimental results were generally consistent with the theoretical predictions, suggesting that pendulum length is a significant factor affecting oscillation time. Any differences between the measured and predicted periods may be attributed to experimental uncertainties. These include human reaction time when starting and stopping the stopwatch, inaccurate measurements of the pendulum length, air resistance, and friction at the pivot point. Additionally, variations in the release angle or accidentally applying force when releasing the pendulum may have influenced the results.\n\nTo improve the accuracy of the experiment, multiple oscillations could be timed and divided by their total number to calculate an average period. Repeating measurements at each length would also reduce random errors. Overall, the experiment successfully demonstrated that increasing pendulum length increases its period, supporting the theoretical model of simple harmonic motion and the relationship between pendulum length and gravitational acceleration.",
+  "sha256": "26e8a8072ed84b34b76b1fb937ccdecd6b38782415f731dc01b10bd62754cdc6"
+ },
+ {
+  "id": "l04",
+  "genre": "lab",
+  "prompt": "Write a 220-word conclusion for a biology lab report on osmosis in potato slices placed in salt solutions. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T11:04:41.261Z",
+  "words": 224,
+  "text": "The results of this experiment demonstrated how osmosis affects potato slices when placed in salt solutions of different concentrations. The observations showed that the movement of water into or out of the potato cells depended on the concentration of the surrounding solution. In solutions with a lower salt concentration, water moved into the potato cells through their partially permeable membranes, causing the slices to become firmer and increase in mass. In contrast, potato slices placed in higher salt concentrations lost water to their surroundings, resulting in a decrease in mass and a softer texture. This occurred because water moved from an area of higher water potential to an area of lower water potential. The results support the hypothesis that increasing the salt concentration of the surrounding solution causes potato cells to lose more water through osmosis. However, some variations in the results may have been caused by experimental errors, such as inconsistent potato slice sizes, inaccurate measurements, or differences in the time each slice spent in the solutions. Overall, the experiment successfully demonstrated the principles of osmosis and the importance of concentration gradients in controlling water movement across cell membranes. It also highlighted how plant cells respond to changes in their external environment. Further investigations could improve reliability by using more samples and testing additional salt concentrations to identify the isotonic point more accurately.",
+  "sha256": "a0498d7dc3b9d64767454a176148c0f6c35e02ec781512c68aeeee79fca44b90"
+ },
+ {
+  "id": "l05",
+  "genre": "lab",
+  "prompt": "Write a 230-word discussion section for a chemistry lab report on titrating acetic acid in vinegar with sodium hydroxide. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T11:05:06.446Z",
+  "words": 239,
+  "text": "The titration of acetic acid in vinegar with sodium hydroxide demonstrated the application of acid-base neutralization to determine the concentration of an unknown acid. During the experiment, sodium hydroxide was gradually added to the vinegar sample until the endpoint was reached, indicated by a faint, persistent pink color from the phenolphthalein indicator. The reaction between acetic acid and sodium hydroxide occurs in a 1:1 mole ratio, as represented by the balanced chemical equation: CH\u2083COOH + NaOH \u2192 CH\u2083COONa + H\u2082O. This relationship allowed the amount of acetic acid present in the vinegar to be calculated using the known concentration and volume of sodium hydroxide.\n\nThe experimental results provided an estimate of the acetic acid concentration and could be compared with the typical acidity of commercial vinegar, approximately 5% acetic acid. Differences between the calculated and expected values may have resulted from experimental errors, including overshooting the endpoint, inaccurate volume measurements, or improperly rinsing the burette and other glassware. Additionally, subjective identification of the faint pink endpoint may have introduced uncertainty in determining the precise volume of sodium hydroxide required.\n\nDespite these potential sources of error, the titration provided a reliable method for analyzing vinegar acidity. Repeating the experiment and averaging consistent trials would improve precision and reduce random error. Overall, this experiment demonstrated how stoichiometry and acid-base titration can be used to determine the concentration of an unknown solution and evaluate the accuracy of a commercial product's labeled acidity.",
+  "sha256": "09af9a37092206352ab3daf8d3f57b5fcbed8b5581c206701dd5d55ea8ed893c"
+ },
+ {
+  "id": "d09",
+  "genre": "discussion",
+  "prompt": "Write a 170-word discussion board post for an online sociology course responding to the prompt: Does technology bring people closer together or push them apart? Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-12-02T11:00:51.490Z",
+  "words": 178,
+  "text": "Technology can both bring people closer together and push them apart, depending on how it is used. In today's society, social media, texting, and video calls make it easier than ever to communicate with people regardless of distance. For example, families who live in different states or countries can stay connected through video chats and daily messages. Technology also allows people to meet others with similar interests, build friendships, and connect with communities they might not otherwise have access to.\n\nHowever, technology can also create distance in our personal relationships. Many people spend so much time on their phones that they pay less attention to the people physically around them. Social media can also create unrealistic expectations, jealousy, and feelings of loneliness when people compare their lives to others online. From a sociological perspective, technology influences how we interact and develop relationships within society.\n\nOverall, I believe technology brings people closer when used responsibly, but it can push people apart when it replaces meaningful, face-to-face interactions. The key is finding a healthy balance between online and real-life communication.",
+  "sha256": "11fcf301765034296c72cf418eac5866f5c71249e05703f2d27a03fc20762870"
+ },
+ {
+  "id": "e11",
+  "genre": "essay",
+  "prompt": "Write a 230-word argumentative essay for a high school English class arguing that social media does more harm than good for teenagers. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-12-02T10:58:42.633Z",
+  "words": 235,
+  "text": "Social media has become a major part of teenagers\u2019 everyday lives, allowing them to communicate, share experiences, and stay informed. Although these platforms offer some benefits, they often create more problems than they solve. Social media does more harm than good for teenagers because it negatively affects mental health, encourages cyberbullying, and distracts students from their education.\n\nOne major disadvantage of social media is its impact on mental health. Teenagers constantly see unrealistic pictures and lifestyles online, causing them to compare themselves to others. This can lead to low self-esteem, insecurity, anxiety, and depression. Many young people begin to believe their lives are not good enough because they do not look or live like the people they follow. Instead of building confidence, social media can make teenagers feel worse about themselves.\n\nAnother problem is cyberbullying. Unlike traditional bullying, online harassment can happen at any time, even when teenagers are at home. Hurtful comments, embarrassing pictures, and negative messages can spread quickly, making victims feel unsafe and isolated. This can seriously affect their emotional well-being.\n\nAdditionally, social media can interfere with schoolwork. Teenagers may spend hours scrolling through videos instead of studying, completing assignments, or getting enough sleep. As a result, their grades and productivity may suffer.\n\nIn conclusion, while social media can help teenagers connect with others, its negative effects are too significant to ignore. Protecting teenagers' mental health, safety, and education should come first.",
+  "sha256": "d1f92b0710285c630c5942cc57d0710e72e60eb84afb32fbb7b869da3ea050c4"
+ },
+ {
+  "id": "l09",
+  "genre": "lab",
+  "prompt": "Write a 220-word discussion section for a college biology lab report on an experiment testing the effect of light intensity on the rate of photosynthesis. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-12-02T11:00:17.653Z",
+  "words": 228,
+  "text": "The results of this experiment demonstrate the relationship between light intensity and the rate of photosynthesis. As light intensity increased, the rate of photosynthesis generally increased, as indicated by the greater production of oxygen bubbles over a given period. This supports the hypothesis that increasing light availability increases the rate of photosynthesis because light provides the energy needed to drive the process. However, the rate may eventually reach a plateau, suggesting that light is no longer the limiting factor and other variables, such as carbon dioxide concentration, temperature, or water availability, begin to restrict photosynthetic activity.\n\nSeveral factors may have influenced the accuracy of the results. Variations in measuring light intensity, counting oxygen bubbles, maintaining consistent distances between the light source and the plant, and controlling temperature could have introduced experimental error. Additionally, oxygen bubbles may have varied in size, making bubble counts an imperfect measurement of photosynthetic rate. Repeating each trial and calculating average results could improve reliability.\n\nOverall, the findings suggest that light intensity plays an important role in regulating photosynthesis. The experiment illustrates how environmental conditions influence biological processes and demonstrates the importance of limiting factors in determining reaction rates. Future investigations could examine the effects of different carbon dioxide concentrations or temperatures while keeping light intensity constant. These experiments would provide a better understanding of how multiple environmental factors interact to influence photosynthetic efficiency.",
+  "sha256": "01013c961b84f61d0ee98870e421cedf0139aec24fff1015bb95185f9d057616"
+ }
+]
