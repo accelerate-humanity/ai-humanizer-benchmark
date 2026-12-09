@@ -5,6 +5,7 @@ An open, reproducible benchmark. We ran the same 25 AI-written student essays th
 **Disclosure:** this benchmark was run by EndSchool, and one of the twenty humanizers, EndSchool, is ours. That is why everything is published: you don't have to take our word for any number below.
 
 Live write-up with charts: https://endschool.today/humanizer-benchmark
+Sortable leaderboard built from this data: https://humanizerbenchmarks.org
 
 ## Results (Pangram)
 
