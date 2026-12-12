@@ -1,5 +1,7 @@
 # AI Humanizer Benchmark: 20 Humanizers vs Pangram on 25 Student Essays
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25109009.svg)](https://doi.org/10.5281/zenodo.25109009)
+
 An open, reproducible benchmark. We ran the same 25 AI-written student essays through 20 AI humanizers at each tool's default free settings (Nov 28 to Dec 3, 2026), then scored every output with [Pangram](https://www.pangram.com), an independent AI detector. Every essay, verdict and script is in this repository, and every raw output and detector response is downloadable, so you can re-run any result yourself.
 
 **Disclosure:** this benchmark was run by EndSchool, and one of the twenty humanizers, EndSchool, is ours. That is why everything is published: you don't have to take our word for any number below.
@@ -55,4 +57,4 @@ The full raw outputs, detector responses and screenshots (larger files) can be d
 
 ## License
 
-Data and text: CC BY 4.0. Scripts: MIT. Please cite as: EndSchool, "AI Humanizer Benchmark: 20 Humanizers vs Pangram on 25 Student Essays" (Dec 2026), https://endschool.today/humanizer-benchmark
+Data and text: CC BY 4.0. Scripts: MIT. Please cite as: EndSchool, "AI Humanizer Benchmark: 20 Humanizers vs Pangram on 25 Student Essays" (Dec 2026). Zenodo. https://doi.org/10.5281/zenodo.25109009
