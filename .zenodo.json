@@ -1,0 +1,14 @@
+{
+  "title": "AI Humanizer Benchmark: 20 Humanizers vs Pangram on 25 Student Essays",
+  "upload_type": "dataset",
+  "description": "<p>An open, reproducible benchmark. The same 25 AI-written student essays were run through 20 AI humanizers at each tool's default free settings (Nov 28 to Dec 3, 2026), and every output was scored with the Pangram AI detector. The essays, per-essay verdicts and scoring scripts are included so any result can be re-run.</p><p><strong>Disclosure:</strong> this benchmark was run by EndSchool, and one of the humanizers tested, EndSchool, is ours. That is why everything is published.</p><p>Live write-up: https://endschool.today/humanizer-benchmark. Sortable leaderboard: https://humanizerbenchmarks.org</p>",
+  "creators": [{"name": "EndSchool"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["AI humanizer", "AI detection", "Pangram", "benchmark", "student essays", "AI detector evaluation"],
+  "related_identifiers": [
+    {"identifier": "https://humanizerbenchmarks.org", "relation": "isDocumentedBy", "resource_type": "other"},
+    {"identifier": "https://endschool.today/humanizer-benchmark", "relation": "isDocumentedBy", "resource_type": "publication"},
+    {"identifier": "https://huggingface.co/datasets/HarleyChu/ai-humanizer-benchmark", "relation": "isIdenticalTo", "resource_type": "dataset"}
+  ]
+}
