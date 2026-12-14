@@ -13,26 +13,26 @@ Sortable leaderboard built from this data: https://humanizerbenchmarks.org
 
 | Humanizer | Read as human by Pangram | Essays scored |
 |---|---|---|
-| EndSchool | 25 of 25 (100%) | 25 of 25 |
+| EndSchool | 22 of 25 (88%) | 25 of 25 |
 | StealthGPT | 18 of 25 (72%) | 25 of 25 |
+| WriteHuman | 13 of 19 (68%) | 19 of 25 |
 | Clever AI Humanizer | 16 of 25 (64%) | 25 of 25 |
-| WriteHuman | 12 of 20 (60%) | 20 of 25 |
 | GPTinf | 4 of 8 (50%) | 8 of 25 |
 | SciSpace | 10 of 25 (40%) | 25 of 25 |
 | Humanize AI (humanizeai.pro) | 4 of 25 (16%) | 25 of 25 |
-| SuperHumanizer | 3 of 25 (12%) | 25 of 25 |
-| Solvely | 2 of 24 (8%) | 24 of 25 |
-| Walter Writes "Lite" (free demo) | 1 of 25 (4%) | 25 of 25 |
+| SuperHumanizer | 2 of 25 (8%) | 25 of 25 |
+| Solvely | 1 of 25 (4%) | 25 of 25 |
 | Undetectable AI | 0 of 25 (0%) | 25 of 25 |
 | QuillBot | 0 of 9 (0%) | 9 of 25 |
-| StealthWriter | 0 of 23 (0%) | 23 of 25 |
+| StealthWriter | 0 of 21 (0%) | 21 of 25 |
 | HIX Bypass | 0 of 25 (0%) | 25 of 25 |
-| AI Humanize | 0 of 13 (0%) | 13 of 25 |
+| Walter Writes "Lite" (free demo) | 0 of 25 (0%) | 25 of 25 |
+| AI Humanize | 0 of 14 (0%) | 14 of 25 |
 | ChatGPT (first-party, prompted) | 0 of 25 (0%) | 25 of 25 |
 | DeepAI | 0 of 25 (0%) | 25 of 25 |
-| HumanizeAI.co | 0 of 24 (0%) | 24 of 25 |
-| Netus AI | 0 of 21 (0%) | 21 of 25 |
-| Smodin | 0 of 25 (0%) | 25 of 25 |
+| HumanizeAI.co | 0 of 20 (0%) | 20 of 25 |
+| Netus AI | 0 of 9 (0%) | 9 of 25 |
+| Smodin | 0 of 21 (0%) | 21 of 25 |
 | No humanizer (original ChatGPT essays) | 0 of 25 (0%) | 25 of 25 |
 
 Tools that returned fewer than 5 scorable outputs on their free tier are left out of the table and kept in `data/verdicts.csv` and `data/summary.json`. "Read as human" uses Pangram's own verdict label. A tool's percentage is over the essays Pangram actually scored for it.

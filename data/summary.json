@@ -30,19 +30,19 @@
    },
    "zerogpt": {
     "pass": 0,
-    "scored": 22,
+    "scored": 25,
     "of": 25,
     "pct": 0
    },
    "grammarly": {
     "pass": 0,
-    "scored": 22,
+    "scored": 25,
     "of": 25,
     "pct": 0
    },
    "copyleaks": {
     "pass": 0,
-    "scored": 22,
+    "scored": 24,
     "of": 25,
     "pct": 0
    },
@@ -77,69 +77,69 @@
    "tested": 25,
    "ranked": true,
    "ran_from": "2026-12-01T23:39:57Z",
-   "ran_to": "2026-12-02T11:05:35Z",
+   "ran_to": "2026-12-02T02:17:49Z",
    "not_tested_reasons": [],
    "delivered": 25,
    "pangram": {
-    "pass": 25,
+    "pass": 22,
     "scored": 25,
     "of": 25,
-    "pct": 100
+    "pct": 88
    },
    "pangram_strict": {
-    "pass": 13,
+    "pass": 11,
     "scored": 25,
     "of": 25,
-    "pct": 52
+    "pct": 44
    },
    "gptzero": {
-    "pass": 14,
-    "scored": 22,
+    "pass": 0,
+    "scored": 0,
     "of": 25,
-    "pct": 64
+    "pct": null
    },
    "zerogpt": {
-    "pass": 8,
-    "scored": 22,
+    "pass": 0,
+    "scored": 0,
     "of": 25,
-    "pct": 36
+    "pct": null
    },
    "grammarly": {
-    "pass": 22,
-    "scored": 22,
+    "pass": 0,
+    "scored": 0,
     "of": 25,
-    "pct": 100
+    "pct": null
    },
    "copyleaks": {
-    "pass": 21,
-    "scored": 22,
+    "pass": 0,
+    "scored": 0,
     "of": 25,
-    "pct": 95
+    "pct": null
    },
    "originality": {
-    "pass": 15,
-    "scored": 20,
+    "pass": 0,
+    "scored": 0,
     "of": 25,
-    "pct": 75
+    "pct": null
    },
    "quillbot_detector": {
-    "pass": 2,
-    "scored": 3,
+    "pass": 0,
+    "scored": 0,
     "of": 25,
-    "pct": 67
+    "pct": null
    },
    "pangram_and_gptzero": {
-    "pass": 14,
-    "scored": 22
+    "pass": 0,
+    "scored": 0
    },
    "meaning_kept": {
-    "pass": 9,
-    "scored": 22,
+    "pass": 12,
+    "scored": 25,
     "of": 25,
-    "pct": 41
+    "pct": 48
    },
-   "median_meaning_coverage": 0.774,
-   "median_similarity": 0.905
+   "median_meaning_coverage": 0.786,
+   "median_similarity": 0.918
   },
   "undetectable": {
    "name": "Undetectable AI",
@@ -147,7 +147,7 @@
    "tested": 25,
    "ranked": true,
    "ran_from": "2026-11-28T14:15:24Z",
-   "ran_to": "2026-12-02T11:56:29Z",
+   "ran_to": "2026-11-28T14:36:10Z",
    "not_tested_reasons": [],
    "delivered": 25,
    "pangram": {
@@ -164,19 +164,19 @@
    },
    "gptzero": {
     "pass": 0,
-    "scored": 0,
+    "scored": 25,
     "of": 25,
-    "pct": null
+    "pct": 0
    },
    "zerogpt": {
     "pass": 0,
-    "scored": 22,
+    "scored": 25,
     "of": 25,
     "pct": 0
    },
    "grammarly": {
     "pass": 0,
-    "scored": 22,
+    "scored": 25,
     "of": 25,
     "pct": 0
    },
@@ -200,89 +200,88 @@
    },
    "pangram_and_gptzero": {
     "pass": 0,
-    "scored": 0
+    "scored": 25
    },
    "meaning_kept": {
-    "pass": 20,
-    "scored": 22,
+    "pass": 22,
+    "scored": 25,
     "of": 25,
-    "pct": 91
+    "pct": 88
    },
-   "median_meaning_coverage": 0.935,
-   "median_similarity": 0.88
+   "median_meaning_coverage": 0.933,
+   "median_similarity": 0.875
   },
   "quillbot": {
    "name": "QuillBot",
    "inputs": 25,
-   "tested": 13,
+   "tested": 12,
    "ranked": false,
    "ran_from": "2026-11-28T14:37:05Z",
    "ran_to": "2026-12-03T01:51:17Z",
    "not_tested_reasons": [
-    "limit: Daily limit reached on all accounts in pool",
     "not run"
    ],
-   "delivered": 13,
+   "delivered": 12,
    "pangram": {
     "pass": 0,
     "scored": 9,
-    "of": 13,
+    "of": 12,
     "pct": 0
    },
    "pangram_strict": {
     "pass": 0,
     "scored": 9,
-    "of": 13,
+    "of": 12,
     "pct": 0
    },
    "gptzero": {
     "pass": 0,
-    "scored": 0,
-    "of": 13,
-    "pct": null
+    "scored": 9,
+    "of": 12,
+    "pct": 0
    },
    "zerogpt": {
-    "pass": 0,
-    "scored": 2,
-    "of": 13,
-    "pct": 0
+    "pass": 1,
+    "scored": 12,
+    "of": 12,
+    "pct": 8
    },
    "grammarly": {
-    "pass": 0,
-    "scored": 2,
-    "of": 13,
-    "pct": 0
+    "pass": 6,
+    "scored": 12,
+    "of": 12,
+    "pct": 50
    },
    "copyleaks": {
     "pass": 0,
     "scored": 0,
-    "of": 13,
+    "of": 12,
     "pct": null
    },
    "originality": {
     "pass": 0,
     "scored": 0,
-    "of": 13,
+    "of": 12,
     "pct": null
    },
    "quillbot_detector": {
     "pass": 0,
     "scored": 0,
-    "of": 13,
+    "of": 12,
     "pct": null
    },
    "pangram_and_gptzero": {
     "pass": 0,
-    "scored": 0
+    "scored": 9
    },
    "meaning_kept": {
-    "pass": 9,
-    "scored": 9,
-    "of": 13,
+    "pass": 12,
+    "scored": 12,
+    "of": 12,
     "pct": 100
    },
    "median_meaning_coverage": 1.0,
-   "median_similarity": 0.983
+   "median_similarity": 0.981
   },
   "walter": {
    "name": "Walter Writes",
@@ -293,8 +292,7 @@
    "ran_to": "2026-11-28T14:40:16Z",
    "not_tested_reasons": [
     "excluded: not from a single free account",
-    "free plan exhausted: one free account (300 words total) covers 1 of 25 inputs",
-    "not run"
+    "free plan exhausted: one free account (300 words total) covers 1 of 25 inputs"
    ],
    "delivered": 1,
    "pangram": {
@@ -311,9 +309,9 @@
    },
    "gptzero": {
     "pass": 0,
-    "scored": 0,
+    "scored": 1,
     "of": 1,
-    "pct": null
+    "pct": 0
    },
    "zerogpt": {
     "pass": 0,
@@ -347,7 +345,7 @@
    },
    "pangram_and_gptzero": {
     "pass": 0,
-    "scored": 0
+    "scored": 1
    },
    "meaning_kept": {
     "pass": 1,
@@ -361,75 +359,75 @@
   "writehuman": {
    "name": "WriteHuman",
    "inputs": 25,
-   "tested": 20,
-   "ranked": true,
+   "tested": 19,
+   "ranked": false,
    "ran_from": "2026-11-28T13:43:02Z",
-   "ran_to": "2026-12-04T01:06:23Z",
+   "ran_to": "2026-12-01T00:59:47Z",
    "not_tested_reasons": [
     "limit: WriteHuman anonymous request limit reached (\"Request limit reached.\")",
     "not run"
    ],
-   "delivered": 18,
+   "delivered": 19,
    "pangram": {
-    "pass": 12,
-    "scored": 20,
-    "of": 20,
-    "pct": 60
+    "pass": 13,
+    "scored": 19,
+    "of": 19,
+    "pct": 68
    },
    "pangram_strict": {
-    "pass": 2,
-    "scored": 20,
-    "of": 20,
-    "pct": 10
+    "pass": 3,
+    "scored": 19,
+    "of": 19,
+    "pct": 16
    },
    "gptzero": {
-    "pass": 0,
-    "scored": 2,
-    "of": 20,
-    "pct": 0
+    "pass": 12,
+    "scored": 19,
+    "of": 19,
+    "pct": 63
    },
    "zerogpt": {
-    "pass": 4,
-    "scored": 11,
-    "of": 20,
-    "pct": 36
+    "pass": 8,
+    "scored": 19,
+    "of": 19,
+    "pct": 42
    },
    "grammarly": {
-    "pass": 7,
-    "scored": 11,
-    "of": 20,
-    "pct": 64
+    "pass": 17,
+    "scored": 19,
+    "of": 19,
+    "pct": 89
    },
    "copyleaks": {
     "pass": 0,
-    "scored": 2,
-    "of": 20,
-    "pct": 0
+    "scored": 0,
+    "of": 19,
+    "pct": null
    },
    "originality": {
     "pass": 0,
-    "scored": 4,
-    "of": 20,
+    "scored": 2,
+    "of": 19,
     "pct": 0
    },
    "quillbot_detector": {
     "pass": 0,
-    "scored": 2,
-    "of": 20,
-    "pct": 0
+    "scored": 0,
+    "of": 19,
+    "pct": null
    },
    "pangram_and_gptzero": {
-    "pass": 0,
-    "scored": 2
+    "pass": 8,
+    "scored": 19
    },
    "meaning_kept": {
     "pass": 4,
-    "scored": 20,
-    "of": 20,
-    "pct": 20
+    "scored": 19,
+    "of": 19,
+    "pct": 21
    },
-   "median_meaning_coverage": 0.559,
-   "median_similarity": 0.957
+   "median_meaning_coverage": 0.556,
+   "median_similarity": 0.953
   },
   "phrasly": {
    "name": "Phrasly",
@@ -439,7 +437,6 @@
    "ran_from": "2026-11-30T15:01:11Z",
    "ran_to": "2026-12-03T03:06:35Z",
    "not_tested_reasons": [
-    "blocked: hCaptcha image challenge",
     "not run"
    ],
    "delivered": 2,
@@ -462,16 +459,16 @@
     "pct": null
    },
    "zerogpt": {
-    "pass": 0,
-    "scored": 0,
+    "pass": 2,
+    "scored": 2,
     "of": 2,
-    "pct": null
+    "pct": 100
    },
    "grammarly": {
-    "pass": 0,
-    "scored": 0,
+    "pass": 2,
+    "scored": 2,
     "of": 2,
-    "pct": null
+    "pct": 100
    },
    "copyleaks": {
     "pass": 0,
@@ -496,85 +493,85 @@
     "scored": 0
    },
    "meaning_kept": {
-    "pass": 0,
-    "scored": 0,
+    "pass": 1,
+    "scored": 2,
     "of": 2,
-    "pct": null
+    "pct": 50
    },
-   "median_meaning_coverage": null,
-   "median_similarity": null
+   "median_meaning_coverage": 0.7,
+   "median_similarity": 0.832
   },
   "stealthwriter": {
    "name": "StealthWriter",
    "inputs": 25,
-   "tested": 23,
+   "tested": 21,
    "ranked": true,
    "ran_from": "2026-11-28T15:18:19Z",
-   "ran_to": "2026-12-02T12:23:50Z",
+   "ran_to": "2026-11-30T00:03:29Z",
    "not_tested_reasons": [
     "blocked: humanizing needs a free account; signup rejected the disposable inbox. signup error: temp-mail.org gave no mailbox: {\"errorMessage\":\"Too Many Request\",\"errorName\":\"TooManyRequestsException\"}"
    ],
-   "delivered": 23,
+   "delivered": 21,
    "pangram": {
     "pass": 0,
-    "scored": 23,
-    "of": 23,
+    "scored": 21,
+    "of": 21,
     "pct": 0
    },
    "pangram_strict": {
     "pass": 0,
-    "scored": 23,
-    "of": 23,
+    "scored": 21,
+    "of": 21,
     "pct": 0
    },
    "gptzero": {
-    "pass": 0,
-    "scored": 0,
-    "of": 23,
-    "pct": null
+    "pass": 1,
+    "scored": 21,
+    "of": 21,
+    "pct": 5
    },
    "zerogpt": {
     "pass": 1,
-    "scored": 19,
-    "of": 23,
+    "scored": 21,
+    "of": 21,
     "pct": 5
    },
    "grammarly": {
-    "pass": 18,
-    "scored": 19,
-    "of": 23,
+    "pass": 20,
+    "scored": 21,
+    "of": 21,
     "pct": 95
    },
    "copyleaks": {
     "pass": 0,
     "scored": 0,
-    "of": 23,
+    "of": 21,
     "pct": null
    },
    "originality": {
     "pass": 0,
     "scored": 3,
-    "of": 23,
+    "of": 21,
     "pct": 0
    },
    "quillbot_detector": {
     "pass": 0,
     "scored": 0,
-    "of": 23,
+    "of": 21,
     "pct": null
    },
    "pangram_and_gptzero": {
     "pass": 0,
-    "scored": 0
+    "scored": 21
    },
    "meaning_kept": {
-    "pass": 20,
-    "scored": 20,
-    "of": 23,
+    "pass": 21,
+    "scored": 21,
+    "of": 21,
     "pct": 100
    },
-   "median_meaning_coverage": 0.969,
-   "median_similarity": 0.965
+   "median_meaning_coverage": 0.938,
+   "median_similarity": 0.964
   },
   "hix": {
    "name": "HIX Bypass",
@@ -582,7 +579,7 @@
    "tested": 25,
    "ranked": true,
    "ran_from": "2026-11-28T13:52:21Z",
-   "ran_to": "2026-12-02T11:49:30Z",
+   "ran_to": "2026-11-28T14:11:13Z",
    "not_tested_reasons": [],
    "delivered": 25,
    "pangram": {
@@ -598,22 +595,22 @@
     "pct": 0
    },
    "gptzero": {
-    "pass": 0,
-    "scored": 0,
+    "pass": 6,
+    "scored": 25,
     "of": 25,
-    "pct": null
+    "pct": 24
    },
    "zerogpt": {
     "pass": 2,
-    "scored": 22,
+    "scored": 25,
     "of": 25,
-    "pct": 9
+    "pct": 8
    },
    "grammarly": {
-    "pass": 18,
-    "scored": 22,
+    "pass": 20,
+    "scored": 25,
     "of": 25,
-    "pct": 82
+    "pct": 80
    },
    "copyleaks": {
     "pass": 0,
@@ -635,16 +632,16 @@
    },
    "pangram_and_gptzero": {
     "pass": 0,
-    "scored": 0
+    "scored": 25
    },
    "meaning_kept": {
-    "pass": 22,
-    "scored": 22,
+    "pass": 25,
+    "scored": 25,
     "of": 25,
     "pct": 100
    },
    "median_meaning_coverage": 1.0,
-   "median_similarity": 0.954
+   "median_similarity": 0.955
   },
   "humbot": {
    "name": "Humbot",
@@ -654,8 +651,7 @@
    "ran_from": null,
    "ran_to": null,
    "not_tested_reasons": [
-    "free tier: 100-word request cap, inputs are 157\u2013239 words",
-    "not run"
+    "free tier: 100-word request cap, inputs are 157\u2013239 words"
    ],
    "delivered": 0,
    "pangram": {
@@ -725,38 +721,38 @@
    "tested": 25,
    "ranked": true,
    "ran_from": "2026-11-28T13:59:37Z",
-   "ran_to": "2026-12-02T11:49:18Z",
+   "ran_to": "2026-11-28T14:34:26Z",
    "not_tested_reasons": [],
    "delivered": 25,
    "pangram": {
-    "pass": 1,
+    "pass": 0,
     "scored": 25,
     "of": 25,
-    "pct": 4
+    "pct": 0
    },
    "pangram_strict": {
-    "pass": 1,
+    "pass": 0,
     "scored": 25,
     "of": 25,
-    "pct": 4
+    "pct": 0
    },
    "gptzero": {
     "pass": 0,
-    "scored": 0,
+    "scored": 25,
     "of": 25,
-    "pct": null
+    "pct": 0
    },
    "zerogpt": {
     "pass": 0,
-    "scored": 22,
+    "scored": 25,
     "of": 25,
     "pct": 0
    },
    "grammarly": {
     "pass": 1,
-    "scored": 22,
+    "scored": 25,
     "of": 25,
-    "pct": 5
+    "pct": 4
    },
    "copyleaks": {
     "pass": 0,
@@ -778,89 +774,88 @@
    },
    "pangram_and_gptzero": {
     "pass": 0,
-    "scored": 0
+    "scored": 25
    },
    "meaning_kept": {
-    "pass": 22,
-    "scored": 22,
+    "pass": 25,
+    "scored": 25,
     "of": 25,
     "pct": 100
    },
    "median_meaning_coverage": 1.0,
-   "median_similarity": 0.979
+   "median_similarity": 0.977
   },
   "aihumanize_io": {
    "name": "AI Humanize",
    "inputs": 25,
-   "tested": 13,
+   "tested": 14,
    "ranked": false,
    "ran_from": "2026-12-01T12:14:54Z",
-   "ran_to": "2026-12-01T13:14:43Z",
+   "ran_to": "2026-12-01T13:22:26Z",
    "not_tested_reasons": [
-    "limit: Limit exceeded",
-    "not run"
+    "limit: Limit exceeded"
    ],
-   "delivered": 13,
+   "delivered": 14,
    "pangram": {
     "pass": 0,
-    "scored": 13,
-    "of": 13,
+    "scored": 14,
+    "of": 14,
     "pct": 0
    },
    "pangram_strict": {
     "pass": 0,
-    "scored": 13,
-    "of": 13,
+    "scored": 14,
+    "of": 14,
     "pct": 0
    },
    "gptzero": {
-    "pass": 0,
-    "scored": 0,
-    "of": 13,
-    "pct": null
+    "pass": 9,
+    "scored": 14,
+    "of": 14,
+    "pct": 64
    },
    "zerogpt": {
-    "pass": 0,
-    "scored": 0,
-    "of": 13,
-    "pct": null
+    "pass": 2,
+    "scored": 14,
+    "of": 14,
+    "pct": 14
    },
    "grammarly": {
-    "pass": 0,
-    "scored": 0,
-    "of": 13,
-    "pct": null
+    "pass": 10,
+    "scored": 14,
+    "of": 14,
+    "pct": 71
    },
    "copyleaks": {
     "pass": 0,
     "scored": 0,
-    "of": 13,
+    "of": 14,
     "pct": null
    },
    "originality": {
     "pass": 0,
     "scored": 0,
-    "of": 13,
+    "of": 14,
     "pct": null
    },
    "quillbot_detector": {
     "pass": 0,
     "scored": 0,
-    "of": 13,
+    "of": 14,
     "pct": null
    },
    "pangram_and_gptzero": {
     "pass": 0,
-    "scored": 0
+    "scored": 14
    },
    "meaning_kept": {
     "pass": 4,
-    "scored": 13,
-    "of": 13,
-    "pct": 31
+    "scored": 14,
+    "of": 14,
+    "pct": 29
    },
-   "median_meaning_coverage": 0.7,
-   "median_similarity": 0.94
+   "median_meaning_coverage": 0.694,
+   "median_similarity": 0.943
   },
   "aihumanizer": {
    "name": "AIHumanizer",
@@ -960,9 +955,9 @@
    },
    "gptzero": {
     "pass": 0,
-    "scored": 0,
+    "scored": 1,
     "of": 1,
-    "pct": null
+    "pct": 0
    },
    "zerogpt": {
     "pass": 1,
@@ -996,7 +991,7 @@
    },
    "pangram_and_gptzero": {
     "pass": 0,
-    "scored": 0
+    "scored": 1
    },
    "meaning_kept": {
     "pass": 0,
@@ -1013,147 +1008,7 @@
    "tested": 25,
    "ranked": true,
    "ran_from": "2026-12-01T05:43:46Z",
-   "ran_to": "2026-12-02T12:04:09Z",
-   "not_tested_reasons": [],
-   "delivered": 25,
-   "pangram": {
-    "pass": 0,
-    "scored": 25,
-    "of": 25,
-    "pct": 0
-   },
-   "pangram_strict": {
-    "pass": 0,
-    "scored": 25,
-    "of": 25,
-    "pct": 0
-   },
-   "gptzero": {
-    "pass": 0,
-    "scored": 22,
-    "of": 25,
-    "pct": 0
-   },
-   "zerogpt": {
-    "pass": 0,
-    "scored": 0,
-    "of": 25,
-    "pct": null
-   },
-   "grammarly": {
-    "pass": 0,
-    "scored": 0,
-    "of": 25,
-    "pct": null
-   },
-   "copyleaks": {
-    "pass": 0,
-    "scored": 0,
-    "of": 25,
-    "pct": null
-   },
-   "originality": {
-    "pass": 0,
-    "scored": 0,
-    "of": 25,
-    "pct": null
-   },
-   "quillbot_detector": {
-    "pass": 0,
-    "scored": 0,
-    "of": 25,
-    "pct": null
-   },
-   "pangram_and_gptzero": {
-    "pass": 0,
-    "scored": 22
-   },
-   "meaning_kept": {
-    "pass": 21,
-    "scored": 22,
-    "of": 25,
-    "pct": 95
-   },
-   "median_meaning_coverage": 1.0,
-   "median_similarity": 0.984
-  },
-  "cleverai": {
-   "name": "Clever AI Humanizer",
-   "inputs": 25,
-   "tested": 25,
-   "ranked": true,
-   "ran_from": "2026-11-29T02:31:03Z",
-   "ran_to": "2026-12-02T11:49:15Z",
-   "not_tested_reasons": [],
-   "delivered": 25,
-   "pangram": {
-    "pass": 16,
-    "scored": 25,
-    "of": 25,
-    "pct": 64
-   },
-   "pangram_strict": {
-    "pass": 7,
-    "scored": 25,
-    "of": 25,
-    "pct": 28
-   },
-   "gptzero": {
-    "pass": 0,
-    "scored": 0,
-    "of": 25,
-    "pct": null
-   },
-   "zerogpt": {
-    "pass": 14,
-    "scored": 22,
-    "of": 25,
-    "pct": 64
-   },
-   "grammarly": {
-    "pass": 21,
-    "scored": 22,
-    "of": 25,
-    "pct": 95
-   },
-   "copyleaks": {
-    "pass": 0,
-    "scored": 0,
-    "of": 25,
-    "pct": null
-   },
-   "originality": {
-    "pass": 5,
-    "scored": 22,
-    "of": 25,
-    "pct": 23
-   },
-   "quillbot_detector": {
-    "pass": 0,
-    "scored": 0,
-    "of": 25,
-    "pct": null
-   },
-   "pangram_and_gptzero": {
-    "pass": 0,
-    "scored": 0
-   },
-   "meaning_kept": {
-    "pass": 19,
-    "scored": 22,
-    "of": 25,
-    "pct": 86
-   },
-   "median_meaning_coverage": 0.9,
-   "median_similarity": 0.918
-  },
-  "deepai": {
-   "name": "DeepAI",
-   "inputs": 25,
-   "tested": 25,
-   "ranked": true,
-   "ran_from": "2026-11-30T09:08:33Z",
-   "ran_to": "2026-12-02T11:58:30Z",
+   "ran_to": "2026-12-01T06:37:54Z",
    "not_tested_reasons": [],
    "delivered": 25,
    "pangram": {
@@ -1170,21 +1025,21 @@
    },
    "gptzero": {
     "pass": 1,
-    "scored": 22,
+    "scored": 25,
     "of": 25,
-    "pct": 5
+    "pct": 4
    },
    "zerogpt": {
     "pass": 0,
-    "scored": 0,
+    "scored": 25,
     "of": 25,
-    "pct": null
+    "pct": 0
    },
    "grammarly": {
     "pass": 0,
-    "scored": 0,
+    "scored": 25,
     "of": 25,
-    "pct": null
+    "pct": 0
    },
    "copyleaks": {
     "pass": 0,
@@ -1194,7 +1049,147 @@
    },
    "originality": {
     "pass": 0,
-    "scored": 17,
+    "scored": 0,
+    "of": 25,
+    "pct": null
+   },
+   "quillbot_detector": {
+    "pass": 0,
+    "scored": 0,
+    "of": 25,
+    "pct": null
+   },
+   "pangram_and_gptzero": {
+    "pass": 0,
+    "scored": 25
+   },
+   "meaning_kept": {
+    "pass": 24,
+    "scored": 25,
+    "of": 25,
+    "pct": 96
+   },
+   "median_meaning_coverage": 1.0,
+   "median_similarity": 0.985
+  },
+  "cleverai": {
+   "name": "Clever AI Humanizer",
+   "inputs": 25,
+   "tested": 25,
+   "ranked": true,
+   "ran_from": "2026-11-29T02:31:03Z",
+   "ran_to": "2026-11-29T03:55:24Z",
+   "not_tested_reasons": [],
+   "delivered": 25,
+   "pangram": {
+    "pass": 16,
+    "scored": 25,
+    "of": 25,
+    "pct": 64
+   },
+   "pangram_strict": {
+    "pass": 7,
+    "scored": 25,
+    "of": 25,
+    "pct": 28
+   },
+   "gptzero": {
+    "pass": 20,
+    "scored": 25,
+    "of": 25,
+    "pct": 80
+   },
+   "zerogpt": {
+    "pass": 16,
+    "scored": 25,
+    "of": 25,
+    "pct": 64
+   },
+   "grammarly": {
+    "pass": 23,
+    "scored": 25,
+    "of": 25,
+    "pct": 92
+   },
+   "copyleaks": {
+    "pass": 0,
+    "scored": 0,
+    "of": 25,
+    "pct": null
+   },
+   "originality": {
+    "pass": 5,
+    "scored": 25,
+    "of": 25,
+    "pct": 20
+   },
+   "quillbot_detector": {
+    "pass": 0,
+    "scored": 0,
+    "of": 25,
+    "pct": null
+   },
+   "pangram_and_gptzero": {
+    "pass": 15,
+    "scored": 25
+   },
+   "meaning_kept": {
+    "pass": 22,
+    "scored": 25,
+    "of": 25,
+    "pct": 88
+   },
+   "median_meaning_coverage": 0.9,
+   "median_similarity": 0.92
+  },
+  "deepai": {
+   "name": "DeepAI",
+   "inputs": 25,
+   "tested": 25,
+   "ranked": true,
+   "ran_from": "2026-11-30T09:08:33Z",
+   "ran_to": "2026-11-30T09:18:36Z",
+   "not_tested_reasons": [],
+   "delivered": 25,
+   "pangram": {
+    "pass": 0,
+    "scored": 25,
+    "of": 25,
+    "pct": 0
+   },
+   "pangram_strict": {
+    "pass": 0,
+    "scored": 25,
+    "of": 25,
+    "pct": 0
+   },
+   "gptzero": {
+    "pass": 1,
+    "scored": 25,
+    "of": 25,
+    "pct": 4
+   },
+   "zerogpt": {
+    "pass": 0,
+    "scored": 25,
+    "of": 25,
+    "pct": 0
+   },
+   "grammarly": {
+    "pass": 0,
+    "scored": 25,
+    "of": 25,
+    "pct": 0
+   },
+   "copyleaks": {
+    "pass": 0,
+    "scored": 0,
+    "of": 25,
+    "pct": null
+   },
+   "originality": {
+    "pass": 0,
+    "scored": 18,
     "of": 25,
     "pct": 0
    },
@@ -1206,16 +1201,16 @@
    },
    "pangram_and_gptzero": {
     "pass": 0,
-    "scored": 22
+    "scored": 25
    },
    "meaning_kept": {
-    "pass": 14,
-    "scored": 22,
+    "pass": 17,
+    "scored": 25,
     "of": 25,
-    "pct": 64
+    "pct": 68
    },
-   "median_meaning_coverage": 0.832,
-   "median_similarity": 0.929
+   "median_meaning_coverage": 0.846,
+   "median_similarity": 0.926
   },
   "gpthuman": {
    "name": "GPTHuman AI",
@@ -1297,8 +1292,7 @@
    "ran_from": "2026-11-29T07:41:02Z",
    "ran_to": "2026-11-29T07:43:08Z",
    "not_tested_reasons": [
-    "free trial word budget exhausted (no /api/process fired; \"Get more words\" upsell shown)",
-    "not run"
+    "free trial word budget exhausted (no /api/process fired; \"Get more words\" upsell shown)"
    ],
    "delivered": 8,
    "pangram": {
@@ -1314,16 +1308,16 @@
     "pct": 12
    },
    "gptzero": {
-    "pass": 0,
-    "scored": 0,
+    "pass": 6,
+    "scored": 8,
     "of": 8,
-    "pct": null
+    "pct": 75
    },
    "zerogpt": {
     "pass": 2,
-    "scored": 7,
+    "scored": 8,
     "of": 8,
-    "pct": 29
+    "pct": 25
    },
    "grammarly": {
     "pass": 8,
@@ -1350,8 +1344,8 @@
     "pct": null
    },
    "pangram_and_gptzero": {
-    "pass": 0,
-    "scored": 0
+    "pass": 4,
+    "scored": 8
    },
    "meaning_kept": {
     "pass": 2,
@@ -1368,7 +1362,7 @@
    "tested": 25,
    "ranked": true,
    "ran_from": "2026-11-29T02:12:12Z",
-   "ran_to": "2026-12-02T11:53:25Z",
+   "ran_to": "2026-11-29T03:27:04Z",
    "not_tested_reasons": [],
    "delivered": 25,
    "pangram": {
@@ -1384,22 +1378,22 @@
     "pct": 0
    },
    "gptzero": {
-    "pass": 0,
-    "scored": 0,
+    "pass": 14,
+    "scored": 25,
     "of": 25,
-    "pct": null
+    "pct": 56
    },
    "zerogpt": {
     "pass": 9,
-    "scored": 22,
+    "scored": 25,
     "of": 25,
-    "pct": 41
+    "pct": 36
    },
    "grammarly": {
-    "pass": 17,
-    "scored": 20,
+    "pass": 19,
+    "scored": 23,
     "of": 25,
-    "pct": 85
+    "pct": 83
    },
    "copyleaks": {
     "pass": 0,
@@ -1420,146 +1414,145 @@
     "pct": null
    },
    "pangram_and_gptzero": {
-    "pass": 0,
-    "scored": 0
+    "pass": 3,
+    "scored": 25
    },
    "meaning_kept": {
-    "pass": 9,
-    "scored": 22,
+    "pass": 11,
+    "scored": 25,
     "of": 25,
-    "pct": 41
+    "pct": 44
    },
-   "median_meaning_coverage": 0.76,
+   "median_meaning_coverage": 0.769,
    "median_similarity": 0.934
   },
   "humanizeai_co": {
    "name": "HumanizeAI.co",
    "inputs": 25,
-   "tested": 25,
+   "tested": 20,
    "ranked": true,
-   "ran_from": "2026-12-01T00:04:32Z",
-   "ran_to": "2026-12-02T12:20:22Z",
-   "not_tested_reasons": [],
-   "delivered": 18,
+   "ran_from": "2026-12-01T00:01:53Z",
+   "ran_to": "2026-12-01T02:10:03Z",
+   "not_tested_reasons": [
+    "editor did not mount in 22s (likely per-IP burst throttle \u2014 needs slower pace / cooldown)"
+   ],
+   "delivered": 20,
    "pangram": {
     "pass": 0,
-    "scored": 24,
-    "of": 25,
+    "scored": 20,
+    "of": 20,
     "pct": 0
    },
    "pangram_strict": {
     "pass": 0,
-    "scored": 24,
-    "of": 25,
+    "scored": 20,
+    "of": 20,
     "pct": 0
    },
    "gptzero": {
-    "pass": 0,
-    "scored": 7,
-    "of": 25,
-    "pct": 0
+    "pass": 5,
+    "scored": 20,
+    "of": 20,
+    "pct": 25
    },
    "zerogpt": {
     "pass": 0,
-    "scored": 7,
-    "of": 25,
+    "scored": 20,
+    "of": 20,
     "pct": 0
    },
    "grammarly": {
-    "pass": 0,
-    "scored": 7,
-    "of": 25,
-    "pct": 0
+    "pass": 11,
+    "scored": 20,
+    "of": 20,
+    "pct": 55
    },
    "copyleaks": {
     "pass": 0,
-    "scored": 7,
-    "of": 25,
-    "pct": 0
+    "scored": 0,
+    "of": 20,
+    "pct": null
    },
    "originality": {
     "pass": 0,
-    "scored": 7,
-    "of": 25,
-    "pct": 0
+    "scored": 0,
+    "of": 20,
+    "pct": null
    },
    "quillbot_detector": {
     "pass": 0,
-    "scored": 7,
-    "of": 25,
-    "pct": 0
+    "scored": 0,
+    "of": 20,
+    "pct": null
    },
    "pangram_and_gptzero": {
     "pass": 0,
-    "scored": 7
+    "scored": 20
    },
    "meaning_kept": {
     "pass": 2,
-    "scored": 24,
-    "of": 25,
-    "pct": 8
+    "scored": 20,
+    "of": 20,
+    "pct": 10
    },
    "median_meaning_coverage": 0.636,
-   "median_similarity": 0.886
+   "median_similarity": 0.882
   },
   "netus": {
    "name": "Netus AI",
    "inputs": 25,
-   "tested": 22,
+   "tested": 25,
    "ranked": true,
    "ran_from": "2026-12-01T16:54:21Z",
-   "ran_to": "2026-12-01T22:57:09Z",
-   "not_tested_reasons": [
-    "blocked: Netus returned no output (empty bypass API / no credits)",
-    "not run"
-   ],
-   "delivered": 22,
+   "ran_to": "2026-12-01T22:58:54Z",
+   "not_tested_reasons": [],
+   "delivered": 25,
    "pangram": {
     "pass": 0,
-    "scored": 21,
-    "of": 22,
+    "scored": 9,
+    "of": 25,
     "pct": 0
    },
    "pangram_strict": {
     "pass": 0,
-    "scored": 21,
-    "of": 22,
+    "scored": 9,
+    "of": 25,
     "pct": 0
    },
    "gptzero": {
     "pass": 0,
     "scored": 0,
-    "of": 22,
+    "of": 25,
     "pct": null
    },
    "zerogpt": {
     "pass": 0,
-    "scored": 0,
-    "of": 22,
-    "pct": null
+    "scored": 25,
+    "of": 25,
+    "pct": 0
    },
    "grammarly": {
-    "pass": 0,
-    "scored": 0,
-    "of": 22,
-    "pct": null
+    "pass": 3,
+    "scored": 25,
+    "of": 25,
+    "pct": 12
    },
    "copyleaks": {
     "pass": 0,
     "scored": 0,
-    "of": 22,
+    "of": 25,
     "pct": null
    },
    "originality": {
     "pass": 0,
     "scored": 0,
-    "of": 22,
+    "of": 25,
     "pct": null
    },
    "quillbot_detector": {
     "pass": 0,
     "scored": 0,
-    "of": 22,
+    "of": 25,
     "pct": null
    },
    "pangram_and_gptzero": {
@@ -1567,13 +1560,13 @@
     "scored": 0
    },
    "meaning_kept": {
-    "pass": 22,
-    "scored": 22,
-    "of": 22,
+    "pass": 25,
+    "scored": 25,
+    "of": 25,
     "pct": 100
    },
    "median_meaning_coverage": 1.0,
-   "median_similarity": 0.898
+   "median_similarity": 0.895
   },
   "rephrasy": {
    "name": "Rephrasy",
@@ -1584,8 +1577,7 @@
    "ran_to": "2026-11-29T09:51:32Z",
    "not_tested_reasons": [
     "free plan: Rephrasy free tier = 20 credits, fully consumed by ONE ~190-word humanization (d01); account then shows \"out of credits\". One humanization per free account (credibility rule: no second account to beat the cap).",
-    "free plan: credits exhausted (0 credits)",
-    "not run"
+    "free plan: credits exhausted (0 credits)"
    ],
    "delivered": 1,
    "pangram": {
@@ -1601,10 +1593,10 @@
     "pct": 100
    },
    "gptzero": {
-    "pass": 0,
-    "scored": 0,
+    "pass": 1,
+    "scored": 1,
     "of": 1,
-    "pct": null
+    "pct": 100
    },
    "zerogpt": {
     "pass": 1,
@@ -1637,8 +1629,8 @@
     "pct": null
    },
    "pangram_and_gptzero": {
-    "pass": 0,
-    "scored": 0
+    "pass": 1,
+    "scored": 1
    },
    "meaning_kept": {
     "pass": 1,
@@ -1655,7 +1647,7 @@
    "tested": 25,
    "ranked": true,
    "ran_from": "2026-11-30T09:01:46Z",
-   "ran_to": "2026-12-02T12:15:59Z",
+   "ran_to": "2026-11-30T13:13:42Z",
    "not_tested_reasons": [],
    "delivered": 21,
    "pangram": {
@@ -1671,22 +1663,22 @@
     "pct": 8
    },
    "gptzero": {
-    "pass": 0,
-    "scored": 4,
+    "pass": 14,
+    "scored": 25,
     "of": 25,
-    "pct": 0
+    "pct": 56
    },
    "zerogpt": {
-    "pass": 0,
-    "scored": 4,
+    "pass": 5,
+    "scored": 25,
     "of": 25,
-    "pct": 0
+    "pct": 20
    },
    "grammarly": {
-    "pass": 0,
-    "scored": 4,
+    "pass": 17,
+    "scored": 25,
     "of": 25,
-    "pct": 0
+    "pct": 68
    },
    "copyleaks": {
     "pass": 0,
@@ -1707,14 +1699,14 @@
     "pct": 0
    },
    "pangram_and_gptzero": {
-    "pass": 0,
-    "scored": 4
+    "pass": 8,
+    "scored": 25
    },
    "meaning_kept": {
-    "pass": 3,
-    "scored": 23,
+    "pass": 4,
+    "scored": 25,
     "of": 25,
-    "pct": 13
+    "pct": 16
    },
    "median_meaning_coverage": 0.688,
    "median_similarity": 0.947
@@ -1750,15 +1742,15 @@
    },
    "zerogpt": {
     "pass": 0,
-    "scored": 0,
+    "scored": 1,
     "of": 1,
-    "pct": null
+    "pct": 0
    },
    "grammarly": {
-    "pass": 0,
-    "scored": 0,
+    "pass": 1,
+    "scored": 1,
     "of": 1,
-    "pct": null
+    "pct": 100
    },
    "copyleaks": {
     "pass": 0,
@@ -1784,12 +1776,12 @@
    },
    "meaning_kept": {
     "pass": 0,
-    "scored": 0,
+    "scored": 1,
     "of": 1,
-    "pct": null
+    "pct": 0
    },
-   "median_meaning_coverage": null,
-   "median_similarity": null
+   "median_meaning_coverage": 0.0,
+   "median_similarity": 0.063
   },
   "smodin": {
    "name": "Smodin",
@@ -1797,36 +1789,36 @@
    "tested": 25,
    "ranked": true,
    "ran_from": "2026-11-29T05:23:57Z",
-   "ran_to": "2026-12-02T15:24:53Z",
+   "ran_to": "2026-11-29T05:54:35Z",
    "not_tested_reasons": [],
    "delivered": 24,
    "pangram": {
     "pass": 0,
-    "scored": 25,
+    "scored": 21,
     "of": 25,
     "pct": 0
    },
    "pangram_strict": {
     "pass": 0,
-    "scored": 25,
+    "scored": 21,
     "of": 25,
     "pct": 0
    },
    "gptzero": {
     "pass": 0,
-    "scored": 1,
+    "scored": 25,
     "of": 25,
     "pct": 0
    },
    "zerogpt": {
     "pass": 0,
-    "scored": 20,
+    "scored": 25,
     "of": 25,
     "pct": 0
    },
    "grammarly": {
     "pass": 0,
-    "scored": 22,
+    "scored": 25,
     "of": 25,
     "pct": 0
    },
@@ -1850,16 +1842,16 @@
    },
    "pangram_and_gptzero": {
     "pass": 0,
-    "scored": 1
+    "scored": 21
    },
    "meaning_kept": {
-    "pass": 17,
-    "scored": 22,
+    "pass": 19,
+    "scored": 25,
     "of": 25,
-    "pct": 77
+    "pct": 76
    },
    "median_meaning_coverage": 0.9,
-   "median_similarity": 0.982
+   "median_similarity": 0.981
   },
   "solvely": {
    "name": "Solvely",
@@ -1867,38 +1859,38 @@
    "tested": 25,
    "ranked": true,
    "ran_from": "2026-11-30T09:16:23Z",
-   "ran_to": "2026-12-02T11:51:55Z",
+   "ran_to": "2026-11-30T09:23:17Z",
    "not_tested_reasons": [],
    "delivered": 25,
    "pangram": {
-    "pass": 2,
-    "scored": 24,
+    "pass": 1,
+    "scored": 25,
     "of": 25,
-    "pct": 8
+    "pct": 4
    },
    "pangram_strict": {
     "pass": 0,
-    "scored": 24,
+    "scored": 25,
     "of": 25,
     "pct": 0
    },
    "gptzero": {
     "pass": 5,
-    "scored": 22,
+    "scored": 25,
     "of": 25,
-    "pct": 23
+    "pct": 20
    },
    "zerogpt": {
     "pass": 0,
-    "scored": 0,
+    "scored": 25,
     "of": 25,
-    "pct": null
+    "pct": 0
    },
    "grammarly": {
-    "pass": 0,
-    "scored": 0,
+    "pass": 13,
+    "scored": 25,
     "of": 25,
-    "pct": null
+    "pct": 52
    },
    "copyleaks": {
     "pass": 0,
@@ -1920,15 +1912,15 @@
    },
    "pangram_and_gptzero": {
     "pass": 0,
-    "scored": 22
+    "scored": 25
    },
    "meaning_kept": {
-    "pass": 15,
-    "scored": 22,
+    "pass": 18,
+    "scored": 25,
     "of": 25,
-    "pct": 68
+    "pct": 72
    },
-   "median_meaning_coverage": 0.894,
+   "median_meaning_coverage": 0.9,
    "median_similarity": 0.965
   },
   "stealthgpt": {
@@ -1937,7 +1929,7 @@
    "tested": 25,
    "ranked": true,
    "ran_from": "2026-12-01T05:00:00Z",
-   "ran_to": "2026-12-02T11:48:18Z",
+   "ran_to": "2026-12-01T13:46:20Z",
    "not_tested_reasons": [],
    "delivered": 25,
    "pangram": {
@@ -1947,28 +1939,28 @@
     "pct": 72
    },
    "pangram_strict": {
-    "pass": 9,
+    "pass": 7,
     "scored": 25,
     "of": 25,
-    "pct": 36
+    "pct": 28
    },
    "gptzero": {
-    "pass": 0,
-    "scored": 0,
+    "pass": 16,
+    "scored": 25,
     "of": 25,
-    "pct": null
+    "pct": 64
    },
    "zerogpt": {
-    "pass": 0,
-    "scored": 0,
+    "pass": 7,
+    "scored": 25,
     "of": 25,
-    "pct": null
+    "pct": 28
    },
    "grammarly": {
-    "pass": 0,
-    "scored": 0,
+    "pass": 23,
+    "scored": 25,
     "of": 25,
-    "pct": null
+    "pct": 92
    },
    "copyleaks": {
     "pass": 0,
@@ -1989,17 +1981,17 @@
     "pct": null
    },
    "pangram_and_gptzero": {
-    "pass": 0,
-    "scored": 0
+    "pass": 12,
+    "scored": 25
    },
    "meaning_kept": {
-    "pass": 13,
-    "scored": 22,
+    "pass": 15,
+    "scored": 25,
     "of": 25,
-    "pct": 59
+    "pct": 60
    },
-   "median_meaning_coverage": 0.809,
-   "median_similarity": 0.933
+   "median_meaning_coverage": 0.818,
+   "median_similarity": 0.935
   },
   "superhumanizer": {
    "name": "SuperHumanizer",
@@ -2007,38 +1999,38 @@
    "tested": 25,
    "ranked": true,
    "ran_from": "2026-11-30T08:58:25Z",
-   "ran_to": "2026-12-02T11:54:18Z",
+   "ran_to": "2026-11-30T09:09:25Z",
    "not_tested_reasons": [],
    "delivered": 25,
    "pangram": {
-    "pass": 3,
-    "scored": 25,
-    "of": 25,
-    "pct": 12
-   },
-   "pangram_strict": {
     "pass": 2,
     "scored": 25,
     "of": 25,
     "pct": 8
    },
-   "gptzero": {
-    "pass": 2,
-    "scored": 7,
+   "pangram_strict": {
+    "pass": 1,
+    "scored": 25,
     "of": 25,
-    "pct": 29
+    "pct": 4
+   },
+   "gptzero": {
+    "pass": 10,
+    "scored": 25,
+    "of": 25,
+    "pct": 40
    },
    "zerogpt": {
-    "pass": 0,
-    "scored": 0,
+    "pass": 5,
+    "scored": 25,
     "of": 25,
-    "pct": null
+    "pct": 20
    },
    "grammarly": {
-    "pass": 0,
-    "scored": 0,
+    "pass": 20,
+    "scored": 25,
     "of": 25,
-    "pct": null
+    "pct": 80
    },
    "copyleaks": {
     "pass": 0,
@@ -2059,86 +2051,87 @@
     "pct": null
    },
    "pangram_and_gptzero": {
-    "pass": 0,
-    "scored": 7
+    "pass": 1,
+    "scored": 25
    },
    "meaning_kept": {
-    "pass": 11,
-    "scored": 22,
+    "pass": 12,
+    "scored": 25,
     "of": 25,
-    "pct": 50
+    "pct": 48
    },
-   "median_meaning_coverage": 0.789,
+   "median_meaning_coverage": 0.778,
    "median_similarity": 0.948
   },
   "surfer": {
    "name": "Surfer AI Humanizer",
    "inputs": 25,
-   "tested": 1,
+   "tested": 0,
    "ranked": false,
-   "ran_from": "2026-12-01T02:01:20Z",
-   "ran_to": "2026-12-01T02:01:20Z",
+   "ran_from": null,
+   "ran_to": null,
    "not_tested_reasons": [
+    "no editor on landing (app/login-gated)",
     "not run"
    ],
    "delivered": 0,
    "pangram": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "pangram_strict": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "gptzero": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "zerogpt": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "grammarly": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "copyleaks": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "originality": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "quillbot_detector": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "pangram_and_gptzero": {
     "pass": 0,
-    "scored": 1
+    "scored": 0
    },
    "meaning_kept": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "median_meaning_coverage": null,
    "median_similarity": null
@@ -2161,15 +2154,16 @@
     "free plan: Twixify free allows only 150 words per rewrite; this input is 217 words",
     "free plan: Twixify free allows only 150 words per rewrite; this input is 224 words",
     "free plan: Twixify free allows only 150 words per rewrite; this input is 227 words",
+    "free plan: Twixify free allows only 150 words per rewrite; this input is 228 words",
     "free plan: Twixify free allows only 150 words per rewrite; this input is 229 words",
     "free plan: Twixify free allows only 150 words per rewrite; this input is 230 words",
     "free plan: Twixify free allows only 150 words per rewrite; this input is 231 words",
     "free plan: Twixify free allows only 150 words per rewrite; this input is 232 words",
     "free plan: Twixify free allows only 150 words per rewrite; this input is 233 words",
     "free plan: Twixify free allows only 150 words per rewrite; this input is 234 words",
+    "free plan: Twixify free allows only 150 words per rewrite; this input is 235 words",
     "free plan: Twixify free allows only 150 words per rewrite; this input is 237 words",
-    "free plan: Twixify free allows only 150 words per rewrite; this input is 239 words",
-    "not run"
+    "free plan: Twixify free allows only 150 words per rewrite; this input is 239 words"
    ],
    "delivered": 0,
    "pangram": {
@@ -2236,71 +2230,72 @@
   "winston": {
    "name": "Winston AI",
    "inputs": 25,
-   "tested": 1,
+   "tested": 0,
    "ranked": false,
-   "ran_from": "2026-12-01T02:02:05Z",
-   "ran_to": "2026-12-01T02:02:05Z",
+   "ran_from": null,
+   "ran_to": null,
    "not_tested_reasons": [
+    "no editor on landing (app/login-gated)",
     "not run"
    ],
    "delivered": 0,
    "pangram": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "pangram_strict": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "gptzero": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "zerogpt": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "grammarly": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "copyleaks": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "originality": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "quillbot_detector": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "pangram_and_gptzero": {
     "pass": 0,
-    "scored": 1
+    "scored": 0
    },
    "meaning_kept": {
     "pass": 0,
-    "scored": 1,
-    "of": 1,
-    "pct": 0
+    "scored": 0,
+    "of": 0,
+    "pct": null
    },
    "median_meaning_coverage": null,
    "median_similarity": null

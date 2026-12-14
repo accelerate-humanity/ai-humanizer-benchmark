@@ -160,6 +160,16 @@
   "sha256": "a9ec64ed92af8b2fb4367e84a8780b28d45f935e0f6fa998aca48322f1e15745"
  },
  {
+  "id": "e09",
+  "genre": "essay",
+  "prompt": "Write a 260-word argumentative essay on whether college should be tuition-free. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T10:55:58.310Z",
+  "words": 235,
+  "text": "College should be tuition-free because higher education is essential for individual success and society\u2019s progress. However, the high cost of college prevents many talented students from pursuing their dreams. Making college tuition-free would create equal opportunities, reduce student debt, and strengthen the economy.\n\nFirst, tuition-free college would provide equal educational opportunities for students from all economic backgrounds. Many hardworking students cannot afford college, even when they have the ability and motivation to succeed. As a result, they may abandon their education or choose careers based on financial limitations rather than personal interests. Free tuition would allow more students to develop their talents and achieve their goals, regardless of their family\u2019s income.\n\nSecond, eliminating tuition would reduce the financial burden of student loans. Many graduates begin their careers with thousands of dollars in debt, making it difficult to afford housing, transportation, and other necessities. Without tuition expenses, students could focus more on their education and future careers instead of worrying about loan payments.\n\nAdditionally, society would benefit from a more educated population. College graduates often develop valuable skills that contribute to innovation, economic growth, and better communities. Providing affordable access to higher education could help fill important jobs in fields such as healthcare, education, and technology.\n\nSome people argue that tuition-free college would place too much financial responsibility on taxpayers. Although funding such a program would require public investment, the long-term benefits could outweigh the costs.",
+  "sha256": "1a5a50ff60d7a5df6a94e03aa1ede9700291f07d2d772e0e39f14acd60d69ed4"
+ },
+ {
   "id": "e10",
   "genre": "essay",
   "prompt": "Write a 250-word literary analysis of the theme of ambition in Macbeth. Output only the text itself, no title, no headings, no markdown, no bullet points.",
@@ -220,33 +230,23 @@
   "sha256": "09af9a37092206352ab3daf8d3f57b5fcbed8b5581c206701dd5d55ea8ed893c"
  },
  {
-  "id": "d09",
-  "genre": "discussion",
-  "prompt": "Write a 170-word discussion board post for an online sociology course responding to the prompt: Does technology bring people closer together or push them apart? Output only the text itself, no title, no headings, no markdown, no bullet points.",
-  "generator": "ChatGPT (chatgpt.com, logged out, free)",
-  "generated_at": "2026-12-02T11:00:51.490Z",
-  "words": 178,
-  "text": "Technology can both bring people closer together and push them apart, depending on how it is used. In today's society, social media, texting, and video calls make it easier than ever to communicate with people regardless of distance. For example, families who live in different states or countries can stay connected through video chats and daily messages. Technology also allows people to meet others with similar interests, build friendships, and connect with communities they might not otherwise have access to.\n\nHowever, technology can also create distance in our personal relationships. Many people spend so much time on their phones that they pay less attention to the people physically around them. Social media can also create unrealistic expectations, jealousy, and feelings of loneliness when people compare their lives to others online. From a sociological perspective, technology influences how we interact and develop relationships within society.\n\nOverall, I believe technology brings people closer when used responsibly, but it can push people apart when it replaces meaningful, face-to-face interactions. The key is finding a healthy balance between online and real-life communication.",
-  "sha256": "11fcf301765034296c72cf418eac5866f5c71249e05703f2d27a03fc20762870"
- },
- {
-  "id": "e11",
-  "genre": "essay",
-  "prompt": "Write a 230-word argumentative essay for a high school English class arguing that social media does more harm than good for teenagers. Output only the text itself, no title, no headings, no markdown, no bullet points.",
-  "generator": "ChatGPT (chatgpt.com, logged out, free)",
-  "generated_at": "2026-12-02T10:58:42.633Z",
-  "words": 235,
-  "text": "Social media has become a major part of teenagers\u2019 everyday lives, allowing them to communicate, share experiences, and stay informed. Although these platforms offer some benefits, they often create more problems than they solve. Social media does more harm than good for teenagers because it negatively affects mental health, encourages cyberbullying, and distracts students from their education.\n\nOne major disadvantage of social media is its impact on mental health. Teenagers constantly see unrealistic pictures and lifestyles online, causing them to compare themselves to others. This can lead to low self-esteem, insecurity, anxiety, and depression. Many young people begin to believe their lives are not good enough because they do not look or live like the people they follow. Instead of building confidence, social media can make teenagers feel worse about themselves.\n\nAnother problem is cyberbullying. Unlike traditional bullying, online harassment can happen at any time, even when teenagers are at home. Hurtful comments, embarrassing pictures, and negative messages can spread quickly, making victims feel unsafe and isolated. This can seriously affect their emotional well-being.\n\nAdditionally, social media can interfere with schoolwork. Teenagers may spend hours scrolling through videos instead of studying, completing assignments, or getting enough sleep. As a result, their grades and productivity may suffer.\n\nIn conclusion, while social media can help teenagers connect with others, its negative effects are too significant to ignore. Protecting teenagers' mental health, safety, and education should come first.",
-  "sha256": "d1f92b0710285c630c5942cc57d0710e72e60eb84afb32fbb7b869da3ea050c4"
- },
- {
-  "id": "l09",
+  "id": "l06",
   "genre": "lab",
-  "prompt": "Write a 220-word discussion section for a college biology lab report on an experiment testing the effect of light intensity on the rate of photosynthesis. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "prompt": "Write a 220-word introduction for an environmental science lab report testing water quality in a local stream. Output only the text itself, no title, no headings, no markdown, no bullet points.",
   "generator": "ChatGPT (chatgpt.com, logged out, free)",
-  "generated_at": "2026-12-02T11:00:17.653Z",
+  "generated_at": "2026-11-28T11:05:29.973Z",
   "words": 228,
-  "text": "The results of this experiment demonstrate the relationship between light intensity and the rate of photosynthesis. As light intensity increased, the rate of photosynthesis generally increased, as indicated by the greater production of oxygen bubbles over a given period. This supports the hypothesis that increasing light availability increases the rate of photosynthesis because light provides the energy needed to drive the process. However, the rate may eventually reach a plateau, suggesting that light is no longer the limiting factor and other variables, such as carbon dioxide concentration, temperature, or water availability, begin to restrict photosynthetic activity.\n\nSeveral factors may have influenced the accuracy of the results. Variations in measuring light intensity, counting oxygen bubbles, maintaining consistent distances between the light source and the plant, and controlling temperature could have introduced experimental error. Additionally, oxygen bubbles may have varied in size, making bubble counts an imperfect measurement of photosynthetic rate. Repeating each trial and calculating average results could improve reliability.\n\nOverall, the findings suggest that light intensity plays an important role in regulating photosynthesis. The experiment illustrates how environmental conditions influence biological processes and demonstrates the importance of limiting factors in determining reaction rates. Future investigations could examine the effects of different carbon dioxide concentrations or temperatures while keeping light intensity constant. These experiments would provide a better understanding of how multiple environmental factors interact to influence photosynthetic efficiency.",
-  "sha256": "01013c961b84f61d0ee98870e421cedf0139aec24fff1015bb95185f9d057616"
+  "text": "Water quality is an important indicator of the overall health of aquatic ecosystems and the surrounding environment. Streams provide essential resources for wildlife, plants, and human communities, making the monitoring of their physical, chemical, and biological conditions necessary for environmental protection. However, water quality can be affected by several factors, including agricultural runoff, urban development, industrial pollution, litter, and the introduction of harmful chemicals or microorganisms. These pollutants can disrupt aquatic habitats, reduce biodiversity, and make water unsafe for certain uses.\n\nThe purpose of this laboratory investigation is to evaluate the water quality of a local stream by collecting and analyzing water samples. Several water quality indicators will be examined to determine the stream's environmental condition. These indicators may include temperature, pH, dissolved oxygen, turbidity, and nutrient concentrations. Each measurement provides useful information about the physical and chemical characteristics of the water. For example, dissolved oxygen levels influence the survival of aquatic organisms, while pH measurements help identify whether the water is too acidic or alkaline to support healthy aquatic life. Turbidity can also indicate the presence of suspended particles and potential runoff pollution.\n\nBy examining these parameters, this investigation aims to identify possible signs of environmental stress and assess whether the stream provides suitable conditions for aquatic organisms. The results will help demonstrate the importance of regular water quality monitoring in understanding and protecting local freshwater ecosystems.",
+  "sha256": "37d5ba490128d8ed7fbcc32e25a44aeed36439069b2f174236c1b5210909b71c"
+ },
+ {
+  "id": "l07",
+  "genre": "lab",
+  "prompt": "Write a 230-word methods and discussion for a microbiology lab report on the effect of hand sanitizer on bacterial growth on agar plates. Output only the text itself, no title, no headings, no markdown, no bullet points.",
+  "generator": "ChatGPT (chatgpt.com, logged out, free)",
+  "generated_at": "2026-11-28T13:20:48.262Z",
+  "words": 239,
+  "text": "The purpose of this experiment was to investigate the effectiveness of hand sanitizer in reducing bacterial growth on agar plates. Agar plates were prepared and divided into sections to compare bacterial growth under different conditions. Samples were collected using sterile swabs from selected surfaces or hands before and after the application of hand sanitizer. The swabs were carefully streaked across the agar surface using aseptic techniques to minimize contamination. Hand sanitizer was applied to the designated test area, while an untreated sample served as the control. The agar plates were sealed, labelled, and incubated under the laboratory's approved conditions. Following incubation, bacterial growth was observed and compared by examining the number and distribution of visible colonies.\n\nThe results demonstrated that hand sanitizer reduced bacterial growth compared with the untreated control. The treated agar plates generally showed fewer visible colonies, suggesting that the active ingredients in hand sanitizer were effective in reducing the number of viable bacteria transferred to the agar. Alcohol-based sanitizers work by disrupting bacterial cell membranes and denaturing essential proteins, preventing bacterial survival and reproduction. However, some bacterial growth may still have occurred because of incomplete sanitizer coverage, insufficient contact time, or the presence of bacteria with greater resistance to environmental conditions. Experimental limitations may also have included inconsistent sample collection, differences in bacterial concentrations, and accidental contamination. Overall, the findings support the conclusion that hand sanitizer is an effective method of reducing bacterial contamination on hands.",
+  "sha256": "59f76b6d72939d42e24efdf121502fa5c5ba573fe6dc493d02013c259cdf44f4"
  }
 ]
